@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# TypeMood AI
 
-# Run and deploy your AI Studio app
+TypeMood AI predicts your emotional state by extracting behavioral patterns from your typing style. Speed, rhythm, and errors reveal more than you think.
 
-This contains everything you need to run your app locally.
+## Features
+- **Keystroke Dynamics**: Measure speed (WPM/KPM), inter-key delays, and backspaces.
+- **Cognitive-Affective Logic**: Live pattern recognition mapping your rhythm to 5 emotional states (HAPPY, EXCITED, SAD, STRESSED, NEUTRAL).
+- **Offline ML Pipeline**: A pure-Python neural classifier (`ml.py` and `add.py`) trained on simulated dynamics.
+- **Web Interface**: A premium React/Vite web application using Framer Motion animations.
 
-View your app in AI Studio: https://ai.studio/apps/97841200-3e0f-4558-9a3a-f339b91adaa5
+## Getting Started
 
-## Run Locally
+### Prerequisites
+- Node.js (v18+)
+- Python 3
 
-**Prerequisites:**  Node.js
-
-
+### Running the Web Application
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Set up your Gemini API Key in `.env.local`:
+   ```env
+   GEMINI_API_KEY="your-gemini-api-key"
+   ```
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### Running the Python CLI Classifier
+1. Run the classifier terminal:
+   ```bash
+   python add.py
+   ```
