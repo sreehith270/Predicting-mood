@@ -1,0 +1,6 @@
+{
+  "status": "ready",
+  "primary_file": "/ml.py",
+  "interface_file": "/add.py",
+  "description": "Cross-platform neural classification pipeline predicting user mood from keystroke telemetry."
+}
